@@ -20,7 +20,7 @@ I’m especially interested in low-level programming and software development.
 ## Wishes
 - [x] Finding your missing half
 - [x] Getting accepted into a good university
-- [] Finding a good job
+- [ ] Finding a good job
 
 
 ---
