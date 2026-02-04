@@ -17,6 +17,12 @@ I’m especially interested in low-level programming and software development.
 - GitHub: https://github.com/alirf
 - Email: alirfasus@gmail.com
 
+## Wishes
+- [x] Finding your missing half
+- [x] Getting accepted into a good university
+- [] Finding a good job
+
+
 ---
 
 ⭐️ Feel free to check out my repositories and projects!
