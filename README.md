@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Alireza
 
-<!--
-**alirf/alirf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
+I'm a passionate programmer who loves learning new technologies and solving problems.
+I’m especially interested in low-level programming and software development.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning: Assembly, C, Python, C#
+- 💡 Interested in: System Programming, Algorithms, AI
+- 🎯 Goal: Become a professional software developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Languages: C, Assembly, Python, C#
+- Tools: Git, GitHub, VS Code, Office
+- OS: Windows, Linux
+
+## 📫 Contact Me
+- GitHub: https://github.com/alirf
+- Email: alirfasus@gmail.com
+
+---
+
+⭐️ Feel free to check out my repositories and projects!
