@@ -15,7 +15,7 @@ I’m especially interested in low-level programming and software development.
 
 ## 📫 Contact Me
 - GitHub: https://github.com/alirf
-- Email: alirfasus@gmail.com
+- Email: alirf.asus@gmail.com
 
 ---
 
